@@ -7,7 +7,7 @@ public class FreelancerServiceTest {
 
     @Test
     public void testExample1() {
-        FreelanceService service = new FreelanceService();
+        FreelancerService service = new FreelancerService();
 
         int income = 10_000;
         int expenses = 3_000;
@@ -21,7 +21,7 @@ public class FreelancerServiceTest {
 
     @Test
     public void testExample2() {
-        FreelanceService service = new FreelanceService();
+        FreelancerService service = new FreelancerService();
 
         int income = 100_000;
         int expenses = 60_000;
